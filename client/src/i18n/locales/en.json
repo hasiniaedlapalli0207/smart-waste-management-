@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "reportWaste": "Report Waste",
+    "myReports": "My Reports",
+    "wasteMap": "Waste Map",
+    "profile": "Profile",
+    "manageReports": "Manage Reports",
+    "manageUsers": "Manage Users",
+    "reports": "Reports",
+    "analytics": "Analytics",
+    "teams": "Teams",
+    "availableWaste": "Available Waste",
+    "myPickups": "My Pickups"
+  },
+  "common": {
+    "welcome": "Welcome back",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "notifications": "Notifications",
+    "language": "Language",
+    "submit": "Submit Report",
+    "submitting": "Submitting...",
+    "back": "Back",
+    "continue": "Continue"
+  },
+  "report": {
+    "title": "Create New Report",
+    "subtitle": "Help keep your community clean by reporting waste",
+    "step1": "Details",
+    "step2": "Images",
+    "step3": "Location",
+    "basicInfo": "Basic Information",
+    "basicInfoDesc": "Describe what you found",
+    "incidentTitle": "Incident Title",
+    "description": "Description",
+    "classification": "Waste Classification",
+    "classificationDesc": "Help us sort this appropriately",
+    "recyclable": "Recyclable",
+    "nonRecyclable": "Non-Recyclable",
+    "donatable": "Donatable",
+    "priority": "Priority Level",
+    "uploadDocs": "Upload Documentation",
+    "uploadDesc": "Drag & drop photos here",
+    "pinpoint": "Pinpoint Location",
+    "address": "Exact Address / Landmark"
+  }
+}

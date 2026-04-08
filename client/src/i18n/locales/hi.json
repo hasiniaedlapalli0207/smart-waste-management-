@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "reportWaste": "कचरा रिपोर्ट करें",
+    "myReports": "मेरी रिपोर्ट",
+    "wasteMap": "कचरा नक्शा",
+    "profile": "प्रोफ़ाइल",
+    "manageReports": "रिपोर्ट्स प्रबंधित करें",
+    "manageUsers": "उपयोगकर्ता प्रबंधित करें",
+    "reports": "रिपोर्ट्स",
+    "analytics": "एनालिटिक्स",
+    "teams": "टीमें",
+    "availableWaste": "उपलब्ध कचरा",
+    "myPickups": "मेरे पिकअप"
+  },
+  "common": {
+    "welcome": "वापसी पर स्वागत है",
+    "login": "लॉगिन",
+    "register": "रजिस्टर करें",
+    "logout": "लॉग आउट",
+    "notifications": "सूचनाएं",
+    "language": "भाषा",
+    "submit": "रिपोर्ट जमा करें",
+    "submitting": "जमा हो रहा है...",
+    "back": "वापस",
+    "continue": "जारी रखें"
+  },
+  "report": {
+    "title": "नई रिपोर्ट बनाएं",
+    "subtitle": "कचरे की रिपोर्ट कर अपने समुदाय को स्वच्छ रखने में मदद करें",
+    "step1": "विवरण",
+    "step2": "दस्तावेज़",
+    "step3": "स्थान",
+    "basicInfo": "बुनियादी जानकारी",
+    "basicInfoDesc": "बताएं कि आपको क्या मिला",
+    "incidentTitle": "घटना का शीर्षक",
+    "description": "विवरण",
+    "classification": "कचरा वर्गीकरण",
+    "classificationDesc": "इसे ठीक से छांटने में हमारी सहायता करें",
+    "recyclable": "पुनर्नवीनीकरण योग्य",
+    "nonRecyclable": "पुनर्नवीनीकरण योग्य नहीं",
+    "donatable": "दान करने योग्य",
+    "priority": "प्राथमिकता स्तर",
+    "uploadDocs": "दस्तावेज़ अपलोड करें",
+    "uploadDesc": "फोटो यहां खींचें और छोड़ें",
+    "pinpoint": "सटीक स्थान बताएं",
+    "address": "सटीक पता / लैंडमार्क"
+  }
+}
